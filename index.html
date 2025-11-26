@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Setup de Desarrollo</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header>
+        <h1>Mi Setup</h1>
+        <nav>
+            <a href="#about">Sobre mí</a>
+            <a href="#skills">Habilidades</a>
+            <a href="#projects">Proyectos</a>
+            <a href="#contact">Contacto</a>
+        </nav>
+        <button id="toggle-theme" class="theme-btn">Modo oscuro</button>
+    </header>
+
+    <!-- SECCIÓN DEL MODELO 3D -->
+    <section id="hero">
+        <div id="viewer">
+            <div class="loading">Cargando modelo 3D...</div>
+        </div>
+        <p class="hero-text">Bienvenido a mi portafolio con escena 3D creada en Blender e integrada con Three.js.</p>
+    </section>
+
+    <!-- SOBRE MI -->
+    <section id="about" class="panel">
+        <h2>Sobre mí</h2>
+        <img src="assets/img/mi_foto.png" alt="Mi foto" class="avatar">
+        <p>
+            Hola, mi nombre es Gadiel Sosa.  
+            Soy estudiante del ITM, interesado en programación, 3D, diseño web y 
+            tecnologías modernas como Flutter y Three.js.
+        </p>
+    </section>
+
+    <!-- HABILIDADES -->
+    <section id="skills" class="panel">
+        <h2>Habilidades</h2>
+        <ul>
+            <li>HTML, CSS, JavaScript</li>
+            <li>Three.js y WebGL</li>
+            <li>Blender 3D</li>
+            <li>Flutter, Dart</li>
+            <li>Git y GitHub</li>
+        </ul>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="projects" class="panel">
+        <h2>Proyectos</h2>
+        <p>• Setup 3D hecho en Blender</p>
+        <p>• Simulaciones en Python / Flutter</p>
+        <p>• Aplicaciones móviles con Flutter</p>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contact" class="panel">
+        <h2>Contacto</h2>
+        <p>Email: <a href="mailto:gadiel@ejemplo.com">gadiel@ejemplo.com</a></p>
+        <p>GitHub: <a href="https://github.com/gadielsosa" target="_blank">github.com/gadielsosa</a></p>
+    </section>
+
+    <footer>
+        <p>© 2025 Mi Portafolio</p>
+    </footer>
+
+    <!-- Three.js versión global (compatible con tu código) -->
+<script src="https://cdn.jsdelivr.net/npm/three@0.128/build/three.min.js"></script>
+
+<!-- Loaders clásicos (NO jsm) -->
+<script src="https://cdn.jsdelivr.net/npm/three@0.128/examples/js/loaders/GLTFLoader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128/examples/js/controls/OrbitControls.js"></script>
+
+<!-- Tu script -->
+<script src="script.js"></script>
+
+
+</body>
+</html>
